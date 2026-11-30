@@ -213,7 +213,8 @@
         /* PHOTOS */
 
         .photo {
-            height: 400px;
+            min-height: 220px;
+            height: auto;
             background: var(--light);
             color: var(--maroon);
             display: flex;
@@ -225,9 +226,10 @@
         }
 
         .photo img {
-            width: 100%;
-            height: 100%;
-            object-fit: fill;
+            width: auto;
+            height: auto;
+            max-width: 100%;
+            display: block;
         }
 
 
