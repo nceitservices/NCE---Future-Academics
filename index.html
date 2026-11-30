@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,6 +7,10 @@
     <title>Future Academies</title>
 
     <style>
+
+        html {
+            scroll-behavior: smooth;
+        }
 
         * {
             box-sizing: border-box;
@@ -77,6 +80,10 @@
             display: none;
             background: white;
             padding: 15px;
+            position: sticky;
+            top: 92px;
+            z-index: 9;
+            border-bottom: 1px solid var(--gold);
         }
 
         #mobileMenu button {
@@ -94,11 +101,8 @@
         /* PAGE NAVIGATION */
 
         .page {
-            display: none;
-        }
-
-        .page.active {
             display: block;
+            scroll-margin-top: 90px;
         }
 
 
@@ -110,7 +114,6 @@
             color: white;
             padding: 70px 8%;
             border-bottom: 1px solid var(--gold);
-            
         }
 
         .hero h1 {
@@ -227,7 +230,7 @@
             object-fit: fill;
         }
 
-        
+
         /* HOME PAGE STATS */
 
         .stats {
@@ -440,6 +443,7 @@
 
             #mobileMenu {
                 padding: 10px 5%;
+                top: 74px;
             }
 
             .cards,
@@ -544,7 +548,7 @@
 
     <header>
 
-        <a href="#" onclick="showPage('home'); return false;">
+        <a href="#home" onclick="showPage('home'); return false;">
             <img src="webiste photos/Logo.png" class="logo" alt="Logo">
         </a>
 
@@ -576,7 +580,7 @@
 
         <section class="hero">
 
-            <h1>Shaping Tomorrow's Leaders Through Schools, <span style="gold"></span>Training & Academics</h1>
+            <h1>Shaping Tomorrow's Leaders Through Schools, <span style="color: var(--gold);"></span>Training & Academics</h1>
 
             <p>
                 Future Academies brings together K–12 schools,
@@ -829,9 +833,9 @@
 
                 <h2>Our Academic approach </h2>
                 <p>
-                    At Al Mutanabi Charter School, our teaching program combines best practices with flexibility around how material is taught and assessed. It offers room for exploration and builds stronger teacher-student relationships, while prioritizing creativity.  
+                    At Al Mutanabi Charter School, our teaching program combines best practices with flexibility around how material is taught and assessed. It offers room for exploration and builds stronger teacher-student relationships, while prioritizing creativity.  
 
-                    Our approach provides students with a one-of-a-kind experience where they have the opportunity to choose certain subjects to study.  
+                    Our approach provides students with a one-of-a-kind experience where they have the opportunity to choose certain subjects to study.  
 
                     We offer a strong foundation with rigorous standards for completing each grade. At the same time, teachers collaborate to create units of work that are centered around students, in ways that encourage them to think out of the box for solutions. 
                 </p>
@@ -1022,8 +1026,7 @@
     <main id="leadership" class="page">
 
         <section class="hero">
-            <h1>Executive Leadership Team
-</h1>
+            <h1>Executive Leadership Team</h1>
             <p>Our diverse and experienced executive team are dedicated to creating inclusive environments and shaping innovative learning experiences for all New Century students in the Middle East. </p>
         </section>
 
@@ -1157,10 +1160,10 @@ United Arab Emirates.</p>
             <div>
                 <h3>Quick Links</h3>
 
-                <a href="#" onclick="showPage('home'); return false;">Home</a>
-                <a href="#" onclick="showPage('schools'); return false;">Our Schools</a>
-                <a href="#" onclick="showPage('leadership'); return false;">Our Leadership Team</a>
-                <a href="#" onclick="showPage('directors'); return false;">Executive Directors</a>
+                <a href="#home" onclick="showPage('home'); return false;">Home</a>
+                <a href="#schools" onclick="showPage('schools'); return false;">Our Schools</a>
+                <a href="#leadership" onclick="showPage('leadership'); return false;">Our Leadership Team</a>
+                <a href="#directors" onclick="showPage('directors'); return false;">Executive Directors</a>
             </div>
 
             <div>
@@ -1186,21 +1189,17 @@ United Arab Emirates.</p>
 
     <script>
 
-        // Show the selected page
+        // Scroll to the selected section
 
         function showPage(pageName) {
 
-            var pages = document.querySelectorAll(".page");
+            var target = document.getElementById(pageName);
 
-            for (var i = 0; i < pages.length; i++) {
-                pages[i].classList.remove("active");
+            if (target) {
+                target.scrollIntoView({ behavior: "smooth" });
             }
 
-            document.getElementById(pageName).classList.add("active");
-
             closeMenu();
-
-            window.scrollTo(0, 0);
         }
 
 
