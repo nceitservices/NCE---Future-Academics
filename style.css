@@ -257,23 +257,25 @@ nav button:hover {
     line-height: 2;
 }
 
-.school-banner {
-    height: 600px;
-    background: var(--light);
-    color: var(--maroon);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 10px;
-    margin-bottom: 25px;
-    overflow: hidden;
-}
+school-banner {
+            min-height: 300px;
+            height: auto;
+            background: var(--light);
+            color: var(--maroon);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            overflow: hidden;
+        }
 
-.school-banner img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
+        .school-banner img {
+            width: auto;
+            height: auto;
+            max-width: 100%;
+            display: block;
+        }
 
 .back-button {
     background: var(--maroon);
