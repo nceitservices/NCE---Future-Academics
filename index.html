@@ -227,7 +227,17 @@
     object-fit: contain;
     object-position: center;
 }
-    
+    .about-image {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
 
         /* HOME PAGE STATS */
 
@@ -445,6 +455,7 @@
                 padding: 10px 5%;
                 top: 74px;
             }
+            
 
             .cards,
             .stats,
@@ -661,8 +672,9 @@
 
         <section class="section two-columns">
 
-            <div> <img src="webiste photos/Gemini_Generated_Image_4mfnkf4mfnkf4mfn.jpeg" </div>
- 
+<div class="about-image">
+    <img src="webiste photos/Gemini_Generated_Image_4mfnkf4mfnkf4mfn.jpeg" alt="Future Academies">
+</div> 
             <div>
                 <h2 class="section-title">About Future Academies</h2>
 
