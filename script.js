@@ -1,18 +1,14 @@
-// Show the selected page
+// Scroll to the selected section
 
         function showPage(pageName) {
 
-            var pages = document.querySelectorAll(".page");
+            var target = document.getElementById(pageName);
 
-            for (var i = 0; i < pages.length; i++) {
-                pages[i].classList.remove("active");
+            if (target) {
+                target.scrollIntoView({ behavior: "smooth" });
             }
 
-            document.getElementById(pageName).classList.add("active");
-
             closeMenu();
-
-            window.scrollTo(0, 0);
         }
 
 
